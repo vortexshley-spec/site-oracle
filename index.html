@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Oracle d'Amour - 53 Cartes</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <h1>Oracle d'Amour</h1>
+      <p>Choisissez une carte pour lire son message</p>
+    </header>
+
+    <main class="layout">
+      <section aria-label="Liste des cartes">
+        <div id="cards-grid" class="cards-grid"></div>
+      </section>
+    </main>
+
+    <aside
+      id="card-panel"
+      class="card-panel"
+      aria-hidden="true"
+      aria-labelledby="panel-title"
+      role="dialog"
+    >
+      <button id="close-panel" class="close-btn" type="button" aria-label="Fermer">
+        ✕
+      </button>
+      <div class="panel-content">
+        <p id="panel-number" class="panel-number"></p>
+        <h2 id="panel-title">Sélectionnez une carte</h2>
+        <p><strong>Sens général :</strong> <span id="panel-sens"></span></p>
+        <p><strong>Message :</strong> <span id="panel-message"></span></p>
+        <p><strong>Mot-clé :</strong> <span id="panel-keyword"></span></p>
+      </div>
+    </aside>
+
+    <div id="overlay" class="overlay" aria-hidden="true"></div>
+
+    <script src="cards-data.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
